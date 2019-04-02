@@ -10,3 +10,4 @@
 | 00000111 | 7 | Error |
 | 00001000 | 8 | Get Messages |
 | 00001001 | 9 | Get Messages (zip) |
+| 00001010 | A | No new Messages |
