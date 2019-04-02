@@ -8,3 +8,4 @@
 | 00000101 | 5 | Send to |
 | 00000110 | 6 | End connection |
 | 00000111 | 7 | Error |
+| 00001000 | 8 | Get Messages |
